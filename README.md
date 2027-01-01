@@ -12,7 +12,7 @@
 </p>
 
 <!-- NOW:START -->
-<a href="https://github.com/Yuvika687/SkyQueryChat"><img src="https://raw.githubusercontent.com/Yuvika687/Yuvika687/output/now-building.svg" width="100%" alt="Now building: SkyQueryChat — AI air-quality analyst for six Indian cities, with proof for every number" /></a>
+<a href="https://github.com/Yuvika687/cybershield-ai"><img src="https://raw.githubusercontent.com/Yuvika687/Yuvika687/output/now-building.svg" width="100%" alt="Now building: cybershield-ai — " /></a>
 <!-- NOW:END -->
 
 <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack — Languages: Python, C++, C, SQL, JavaScript, HTML, CSS. AI/ML: PyTorch, OpenCV, scikit-learn, XGBoost, LightGBM, CatBoost, Hugging Face, NumPy, Pandas. Backend: FastAPI, Flask, Streamlit, SQLAlchemy, JWT. Databases: PostgreSQL, MySQL, SQLite. Tools: Git, GitHub, Linux." />
@@ -28,15 +28,15 @@
 <!-- PROJECTS:START -->
 | Project | What it is | Demo | Language | Stars |
 |:--|:--|:--|:--|--:|
+| [**cybershield-ai**](https://github.com/Yuvika687/cybershield-ai) | — | [▶ Live](https://cybershield-ai-platform.vercel.app) | TypeScript | ★ 0 |
+| [**Unsupervised-Crowd-Density-Segmentation-for-Public-Event-Safety**](https://github.com/Yuvika687/Unsupervised-Crowd-Density-Segmentation-for-Public-Event-Safety) | SafeCrowd Vision — real-time crowd density estimation and unsupervised zone-risk segmentation for public event safety | — | Python | ★ 0 |
 | [**SkyQueryChat**](https://github.com/Yuvika687/SkyQueryChat) | AI air-quality analyst for six Indian cities, with proof for every number | [▶ Live](https://sky-query-chat.vercel.app) | Python | ★ 0 |
 | [**secureface-attendance**](https://github.com/Yuvika687/secureface-attendance) | Face recognition attendance system with a self-trained anti-spoofing liveness check (98.69% acc, 1.31% HTER, MobileNetV3) | — | Python | ★ 0 |
-| [**cybershield-ai**](https://github.com/Yuvika687/cybershield-ai) | — | — | TypeScript | ★ 0 |
 | [**Yuvika-Portfolio**](https://github.com/Yuvika687/Yuvika-Portfolio) | Personal portfolio of Yuvika Malhotra — AI/ML engineer · hand-built in vanilla HTML, CSS &amp; JS · live at yuvika.vercel.app | [▶ Live](https://yuvika.vercel.app) | CSS | ★ 0 |
 | [**CodeShelf**](https://github.com/Yuvika687/CodeShelf) | CodeShelf — spaced repetition revision engine for developers | [▶ Live](https://code-shelf-eight.vercel.app) | Python | ★ 0 |
 | [**OptiLLM**](https://github.com/Yuvika687/OptiLLM) | Intelligent AI gateway: semantic cache, model routing, and cost analytics | — | HTML | ★ 0 |
 | [**LeetCode_solutions**](https://github.com/Yuvika687/LeetCode_solutions) | LeetCode solutions organised by algorithmic pattern, with complexity analysis — C++ and Python | — | Python | ★ 0 |
 | [**Fake-twitter-account-detection-using-supervised-ML**](https://github.com/Yuvika687/Fake-twitter-account-detection-using-supervised-ML) | Supervised ML bot detector for Twitter/X accounts — XGBoost ensemble (AUC 0.946), FastAPI inference, Streamlit dashboard | — | Python | ★ 0 |
-| [**Unsupervised-Crowd-Density-Segmentation-for-Public-Event-Safety**](https://github.com/Yuvika687/Unsupervised-Crowd-Density-Segmentation-for-Public-Event-Safety) | SafeCrowd Vision — real-time crowd density estimation and unsupervised zone-risk segmentation for public event safety | — | Python | ★ 0 |
 | [**AI-Personal-Fitness-and-Diet-Coach**](https://github.com/Yuvika687/AI-Personal-Fitness-and-Diet-Coach) | 🏋️ Your AI-powered personal coach that plans workouts, tracks habits,  analyzes diet &amp; gives real-time fitness guidance — all in one place! 💪🤖 | — | JavaScript | ★ 1 |
 | [**FWI-Predictor**](https://github.com/Yuvika687/FWI-Predictor) | Forest Fire Weather Index prediction — EDA, outlier handling, linear and ridge regression | — | Jupyter Notebook | ★ 0 |
 | [**Artificial-Bee-Colony-Optimisation-for-resource-allocation**](https://github.com/Yuvika687/Artificial-Bee-Colony-Optimisation-for-resource-allocation) | Artificial Bee Colony metaheuristic applied to resource allocation | — | HTML | ★ 0 |
